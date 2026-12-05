@@ -1,1 +1,91 @@
+SIMON NYAMBU NYANGALA
+Aspiring SOC / Cybersecurity Analyst | Security+, ISC2 CC & SC-200 Candidate | ICS/SCADA Security
+simonnyangala38@gmail.com | +254 118 061 623 | Nairobi, Kenya | github.com/S1l3ntAdm1n | github.com/Simon4702 | simonnyambu.tech | linkedin.com/in/simon-nyangala
+PROFESSIONAL SUMMARY
+Motivated cybersecurity professional with a strong foundation in network security, endpoint detection, ICS/SCADA security, and threat analysis. Experienced in deploying SIEM solutions, conducting vulnerability assessments, and building hands-on security lab environments. Holds a Professional Certificate in Cybersecurity (Gomycode Kenya) and a Certified LLM Security Professional (CLLMSP) credential, and has completed the Power Learn Project Data Analytics specialisation (Software Engineering track, 1 Million Devs cohort), with CompTIA Security+ (SY0-701), ISC2 Certified in Cybersecurity (CC), and Microsoft SC-200 (Security Operations Analyst) actively in progress. Competed in the East Africa Intervarsity CTF representing University of the People. Demonstrated ability to design Python-based behavioral monitoring systems and privacy-focused tools. Eager to contribute to a SOC or security operations team as an analyst.
+EDUCATION
+Bachelor of Science in Computer Science	06/2026 – Present
+University of the People
+Software Development	04/2026 – Present
+Power Learn Project Kenya. Completed Data Analytics specialisation (Software Engineering track, 1 Million Devs cohort)
+Professional Certificate in Cybersecurity	09/2025 – 05/2026
+Gomycode Kenya. Relevant coursework: Network Security, Ethical Hacking, Data Analysis, Threat Monitoring
+Kenya Certificate of Secondary Education (KCSE)	08/2021 – 11/2024
+St. Mary’s High School, Lushangonyi. Grade: B-
+TECHNICAL SKILLS
+Cybersecurity & Threat Management
+•	SIEM Deployment & Management: Wazuh for endpoint detection, log analysis and real-time security event alerting; studying Microsoft Sentinel/Defender workflows for SC-200
+•	Network Defense: Firewall implementation (pfSense), VPN tunneling (WireGuard), Intrusion Detection Systems (IDS/IPS)
+•	Vulnerability Assessment & OSINT: Nmap, Nikto, Ettercap, SpiderFoot, Maltego, theHarvester, Shodan CLI, Kali Linux
+•	Malware Analysis: Introductory and intermediate malware analysis techniques
+•	AI/LLM Security: Certified LLM Security Professional (CLLMSP), securing AI systems and LLM-integrated applications
+Data Analytics & Programming
+•	Python: pandas, NumPy, SciPy, matplotlib, seaborn; scripting for security automation, anomaly detection and behavioral analysis
+•	SQL (SQLite): JOINs, CTEs, HAVING, CASE WHEN, window functions (LAG)
+•	Analysis & Reporting: data cleaning and validation, KPI reporting, RFM segmentation, cohort retention analysis, A/B testing (chi-square, 95% confidence intervals), executive memos, Excel summaries
+•	Version Control: Git/GitHub
+Network Engineering & Administration (Cisco)
+•	Cisco Networking: Routing and Switching, VLAN configuration, Subnetting
+•	Network Security: Access Control Lists (ACLs), Port Security, NAT
+•	Device Management: Configuration and troubleshooting of Cisco IOS devices (Routers/Switches)
+Industrial & Critical Infrastructure Security
+•	ICS/SCADA Security: OT security, PLC protection, HMI vulnerability management
+•	Industrial Protocols: Securing Modbus, DNP3 and PROFINET communications
+•	Risk Management: Security controls for critical infrastructure environments
+Systems & Virtualization
+•	Operating Systems: Dual-boot Kali Linux + Windows, Ubuntu Desktop/Server
+•	Virtualization: Lab environment orchestration using Oracle VM VirtualBox
+•	AI & Data Science: Applied AI for anomaly detection and behavioral analysis (HP Data Science & Analytics)
+PROJECTS & PRACTICAL EXPERIENCE
+SentinelMind: Behavioral Cyber Defense Platform	2026 – Present
+Flagship Project
+•	Architecting a behavioral cyber defense platform using Python, TensorFlow, Kafka, Zeek, Docker and React
+•	Focused on behavioral vulnerabilities as an unpatchable risk in cybersecurity
+East Africa Intervarsity CTF	2026
+Representing University of the People
+•	Competed in Web and Forensics challenge categories against regional university teams
+Cybersecurity Lab Environment	2024 – Present
+Home Lab, Ongoing
+•	Deployed a pfSense firewall within VirtualBox to practice network segmentation and firewall rule management
+•	Integrated Wazuh SIEM for real-time log monitoring, correlation and alerting across multiple endpoints
+•	Conducted vulnerability assessments using Nmap and Nikto, documenting weaknesses with remediation steps
+•	Simulated attack scenarios to test detection capabilities and improve defensive rule sets
+PesaPap Mobile-Money Growth & Onboarding Analytics
+Capstone Track B
+•	Audited 3,500 user profiles and 14,000 transactions in Python and SQLite (pandas, SQL), filtering pre-signup date anomalies and pseudonymising user IDs to establish validated KPIs, RFM segments and monthly cohort retention tables
+•	Evaluated an onboarding A/B test (3,000 users) using chi-square testing and 95% confidence intervals (SciPy), quantifying conversion lift and delivering an executive memo, visual report and Excel summary
+PesaPap Week 5 SQL & Growth Analytics
+plp-da-a7-pesapap-growth-analytics
+•	Built a SQLite database from 12,000 transactions and wrote SQL queries (JOIN, HAVING, CTEs, CASE WHEN, LAG) to track monthly volume trends, user tiers and experiment conversion lift
+Rainfall Advisory & Gikomba Market Data Analysis
+Python & NumPy
+•	Processed and analysed tabular datasets across 2+ structured sources to surface actionable trends
+Behavioral Monitoring System	2025 – 2026
+Capstone Project
+•	Designed and implemented a Python-based system to detect anomalous user and system behavior in real time
+•	Collected, structured and labeled datasets to support automated behavioral analysis and threat classification
+•	Delivered an end-to-end solution covering data ingestion, processing and alerting
+Browser Privacy Rating Extension	2025
+Capstone Project
+•	Built a privacy-focused browser extension evaluating tracking resistance, fingerprinting protection, encryption enforcement and data leakage risk
+•	Developed a scoring algorithm to generate actionable privacy ratings for non-technical users
+CERTIFICATIONS & PROFESSIONAL DEVELOPMENT
+•	CompTIA Security+ (SY0-701), CompTIA | Candidate
+•	ISC2 Certified in Cybersecurity (CC), ISC2 | Candidate
+•	Microsoft SC-200: Security Operations Analyst, Microsoft | Candidate
+•	Certified LLM Security Professional (CLLMSP), Red Team Leaders | July 2026
+•	Data Analytics Specialisation (Software Engineering, 1 Million Devs cohort), Power Learn Project
+•	Cisco Network Technician, March 2026
+•	ICS/SCADA Cybersecurity, March 2026
+•	Log Analysis Certificate, Red Team Leaders | January 2026
+•	Artificial Intelligence Training Certificate, ICT Authority & ADMI | February 2026
+•	Cybersecurity and Emerging Technologies Awareness Training, Cyber Shujaa & ICT Authority | February 2026
+•	HP Data Science & Analytics, HP LIFE | September 2025
+•	Malware Analysis (Introduction & Intermediate), Red Team Leaders | In Progress
+•	Certificate in Computer Applications, Dykaan College | 2021
+REFEREES
+Diana Chao, Hackerspace Manager, Gomycode Kenya
+diana.chao@gomycode.co | +254 790 361 780
+Brian Omondi, Cybersecurity Instructor, Gomycode Kenya
+bomondi5@gmail.com | +254 115 909 202
 
